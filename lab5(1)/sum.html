@@ -1,0 +1,35 @@
+<html>
+<head>
+    <meta name="author" content="Золотарев">
+    <meta name="keywords" content="сумматор, сложение, числа">
+    <meta name="description" content="Сумматор двух чисел">
+    <meta http-equiv="content-type" content="text/html">
+    <title>Сумматор</title>
+    <script>
+        function calc() {
+            var a = +document.f1.num1.value;
+            var b = +document.f1.num2.value;
+            document.f1.res.value = a + b;
+        }
+
+        function closeWin() {
+            if (confirm('Закрыть окно?')) {
+                window.close();
+            }
+        }
+    </script>
+</head>
+<body>
+    <h1>Сумматор</h1>
+    <p><b>Студент:</b> Золотарев</p>
+    <form name="f1">
+        <input type="text" name="num1" value="0"> +
+        <input type="text" name="num2" value="0">
+        <input type="button" value="=" onclick="calc()">
+        <input type="text" name="res" value="0" readonly>
+        <input type="reset" value="Очистить">
+        <input type="button" value="Закрыть" onclick="closeWin()">
+    </form>
+    <p><a href="index.html">На главную</a></p>
+</body>
+</html>
